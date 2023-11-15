@@ -1,3 +1,19 @@
+# 15 November 2023
+
+## Workflow page added
+
+## Additions
+
+A workflow page has been added that describes the typical workflow when using the API.
+
+## Updates
+
+The high-level process flow diagram has been moved from the index page to the workflow page.
+
+## What impact does this have?
+
+The workflow should make it clearer how the API functions and how to use it.
+
 # 09 November 2023
 
 ## Parameters and responses updated
