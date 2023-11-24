@@ -2,7 +2,7 @@
 
 ## Broken links
 
-## Updates
+### Updates
 
 Broken links have been fixed
 
@@ -13,15 +13,15 @@ Broken links have been fixed
 
 ## Workflow page added
 
-## Additions
+### Additions
 
 A workflow page has been added that describes the typical workflow when using the API.
 
-## Updates
+### Updates
 
 The high-level process flow diagram has been moved from the index page to the workflow page.
 
-## What impact does this have?
+### What impact does this have?
 
 The workflow should make it clearer how the API functions and how to use it.
 
@@ -29,12 +29,12 @@ The workflow should make it clearer how the API functions and how to use it.
 
 ## Parameters and responses updated
 
-## Updates
+### Updates
 
 * All endpoint pages have updated parameters and responses to reflect the latest version of the API specification.
 * The Endpoint delivery page has been updated to reflect that IE810 and IE837 messages are now available for testing. 
 
-## What impact does this have?
+### What impact does this have?
 
 * You can use the endpoint pages to find out accurate information about the latest API spec.
 
@@ -44,7 +44,7 @@ The workflow should make it clearer how the API functions and how to use it.
 
 The service guide is a high-level overview and reference guide for the new RESTful EMCS API.
 
-## Additions
+### Additions
 
 * A migration page with guidance for users who have previously used the old SOAP EMCS API.
 * Pages describing each endpoint.
@@ -55,6 +55,6 @@ The service guide is a high-level overview and reference guide for the new RESTf
 * Information on using the Developer Hub
 * A high level process flow diagram
 
-## What impact does this have?
+### What impact does this have?
 
 The service guide now provides a high-level overview of the API and relevant documentation, to support you in enabling your software to connect to the API.
