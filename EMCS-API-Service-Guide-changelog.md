@@ -1,3 +1,12 @@
+# 24 November 2023
+
+## Updates
+
+Broken links have been fixed
+
+ - Links to the Technical Interface Specification on the index page
+ - Links to the relevant parts of the API specification on get-trader-information, get-all-messages, get-excise-movements
+
 # 17 November 2023
 
 ## Workflow page added
