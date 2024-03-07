@@ -1,3 +1,22 @@
+# 7 March 2024
+
+## New endpoints and responses updated
+
+### Additions
+* An error codes page has been provided.
+* A page for the 'Get single excise movement' endpoint has been added.
+
+### Updates
+* The 'Get all messages' page has been updated to reflect the use of movement ID. 
+* Additional error statuses have been added to the 'Submit new draft movement', 'Get excise movements', 'Submit a message for an excise movement' and 'Get trader information' pages.
+* The 'Get trader information' page has been updated with a list of valid trader types.
+* New entries added to the Glossary for 'Member state administration' and 'Movement ID'
+* Broken links on the Workflows page have been fixed
+* The process map on the Workflows page has been updated
+
+### What impact does this have?
+The service guide now has up to date information for all endpoints in the EMCS API
+
 # 24 November 2023
 
 ## Broken links
