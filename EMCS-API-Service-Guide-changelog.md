@@ -1,3 +1,16 @@
+# 19 March 2024
+
+## New endpoints and responses updated
+
+### Additions
+* Push notifications
+* A new endpoint to get a specific message XML body for a movement
+
+### What impact does this have?
+You can now receive push notifications when a message is received for a movement via the PPNS API
+
+There is now an endpoint to get the XML body of a specific message for a movement
+
 # 7 March 2024
 
 ## New endpoints and responses updated
