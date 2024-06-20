@@ -1,3 +1,24 @@
+# 20 June 2024
+
+## Updates based on third party developer's feedback
+
+### Additions
+* A new query filter `traderType` has been added to the Get Movements and Get Messages for a Movement Endpoints
+* A message recipient ERN field has been added to the Message response in the Get Messages for a Movement Endpoint
+
+### Updates
+* Response formats have been tidied up and made consistent
+* XML Examples can now be accessed via the service guide and have been updated to Schema version 3.13
+
+### Removals
+* The movement `status` field has been removed from responses
+* Forbidden (403) error responses have been removed from the Get Movements and Pre-validate Trader Endpoints
+
+### What impact does this have?
+New features have been added based on feedback we received from third party developers.
+
+The documentation has been made consistent and correctly reflects what has been implemented.
+
 # 19 March 2024
 
 ## New endpoints and responses updated
